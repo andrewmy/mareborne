@@ -4,7 +4,7 @@ Playable Web 3D Latvian folkloric Soulslike melee combat prototype built with Ty
 
 https://andrewmy.github.io/mareborne/
 
-![MAREBORNE / ĶĒVES DĒLS — Kurbads facing three-headed Trīsgalvis in Sēta](public/og-card.jpg)
+![MAREBORNE / ĶĒVES DĒLS — Kurbads battling three-headed Trīsgalvis in Sēta](docs/screenshot.jpg)
 
 ## Controls
 
