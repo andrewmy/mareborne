@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MAREBORNE" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d1217" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>MAREBORNE — Folklore Combat Prototype</title>
+    <meta
+      name="description"
+      content="3D Latvian folkloric Soulslike melee combat in your browser. Discern true wayside shrines from a witch’s lie and face three-headed Trīsgalvis."
+    />
+    <link rel="canonical" href="https://andrewmy.github.io/mareborne/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MAREBORNE" />
+    <meta property="og:url" content="https://andrewmy.github.io/mareborne/" />
+    <meta property="og:title" content="MAREBORNE — Folklore Combat Prototype" />
+    <meta
+      property="og:description"
+      content="Expose the witch’s wayside lie. Face three-headed Trīsgalvis in weighty 3D WebGL melee combat in your browser."
+    />
+    <meta property="og:image" content="https://andrewmy.github.io/mareborne/og-card.jpg" />
+    <meta
+      property="og:image:secure_url"
+      content="https://andrewmy.github.io/mareborne/og-card.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="MAREBORNE key art showing Kurbads with his iron-banded oak club facing three-headed Trīsgalvis in the misted Baltic homestead arena"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MAREBORNE — Folklore Combat Prototype" />
+    <meta
+      name="twitter:description"
+      content="Expose the witch’s wayside lie. Face three-headed Trīsgalvis in weighty 3D WebGL melee combat in your browser."
+    />
+    <meta name="twitter:image" content="https://andrewmy.github.io/mareborne/og-card.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="MAREBORNE key art showing Kurbads with his iron-banded oak club facing three-headed Trīsgalvis in the misted Baltic homestead arena"
+    />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud-root"></div>
+
+    <div id="boot-loader" role="status" aria-live="polite" aria-label="Loading MAREBORNE">
+      <div class="boot-spinner" aria-hidden="true"></div>
+      <div class="boot-title">MAREBORNE</div>
+      <div class="boot-sub">Approaching the Homestead…</div>
+    </div>
+
+    <div
+      id="webgl-fallback"
+      class="hidden"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="webgl-fallback-title"
+    >
+      <div class="panel fallback-panel">
+        <div class="eyebrow" id="webgl-fallback-kicker">Graphics Unavailable</div>
+        <h1 id="webgl-fallback-title">WebGL Required</h1>
+        <p class="lead" id="webgl-fallback-desc">
+          MAREBORNE needs WebGL hardware graphics to render the 3D homestead arena. Enable hardware
+          acceleration in your browser settings or try a modern browser.
+        </p>
+        <button type="button" class="btn-primary" id="webgl-fallback-reload">Reload Page</button>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="noscript-overlay" role="alert">
+        <div class="panel fallback-panel">
+          <div class="eyebrow">MAREBORNE</div>
+          <h1>JavaScript Required</h1>
+          <p class="lead">
+            MAREBORNE is an interactive 3D WebGL combat prototype. Please enable JavaScript and
+            WebGL in your browser to play.
+          </p>
+        </div>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

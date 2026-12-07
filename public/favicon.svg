@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="256" y1="0" x2="256" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121a23" />
+      <stop offset="55%" stop-color="#0d1217" />
+      <stop offset="100%" stop-color="#080b0f" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#a83226" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#87231e" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#87231e" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="tileClip">
+      <rect width="512" height="512" rx="112" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tileClip)">
+    <rect width="512" height="512" fill="url(#sky)" />
+    <circle cx="256" cy="244" r="166" fill="#87231e" fill-opacity="0.94" stroke="#e4a948" stroke-opacity="0.58" stroke-width="4" />
+    <circle cx="256" cy="244" r="148" fill="url(#moonGlow)" />
+
+    <!-- Dark Baltic pine silhouettes & stone ground -->
+    <polygon points="0,512 0,396 48,320 88,396 118,344 166,434 166,512" fill="#090d11" />
+    <polygon points="512,512 512,396 464,320 424,396 394,344 346,434 346,512" fill="#090d11" />
+    <polygon points="0,512 0,444 256,412 512,444 512,512" fill="#0b0f14" fill-opacity="0.96" />
+
+    <!-- Drop shadow for crisp separation at 16px -->
+    <polygon points="256,120 322,134 360,206 382,316 344,434 200,444 188,366 152,342 138,286 198,152" fill="#070a0d" fill-opacity="0.65" />
+
+    <!-- Sweeping amber-shadowed mane crests -->
+    <polygon points="286,134 348,126 336,178 376,188 356,236 394,258 364,304 384,354 334,414 296,340" fill="#7b6c55" />
+    <polygon points="296,148 342,146 330,190 364,204 344,248 376,272 346,318 358,368 318,412 288,336" fill="#b7864a" />
+
+    <!-- Ears -->
+    <polygon points="212,168 186,98 242,144" fill="#d9ccb4" />
+    <polygon points="254,152 252,84 294,142" fill="#f3e9d3" />
+    <polygon points="256,142 262,102 282,140" fill="#87231e" />
+
+    <!-- Heraldic low-poly Mare head -->
+    <polygon points="204,154 258,136 298,188 232,224" fill="#f3e9d3" />
+    <polygon points="258,136 318,176 330,248 298,188" fill="#d9ccb4" />
+    <polygon points="204,154 232,224 168,318 144,286" fill="#f3e9d3" />
+    <polygon points="232,224 298,188 286,294 218,332 168,318" fill="#dfd3bc" />
+    <polygon points="298,188 330,248 328,356 286,294" fill="#b5a78e" />
+
+    <!-- Muzzle & nostril -->
+    <polygon points="144,286 168,318 218,332 188,364 132,334" fill="#ebe3d0" />
+    <polygon points="132,334 188,364 168,376 128,348" fill="#a99c84" />
+    <polygon points="144,316 160,322 150,334 138,326" fill="#0d1217" />
+
+    <!-- Neck -->
+    <polygon points="218,332 286,294 294,434 206,446" fill="#cfc3aa" />
+    <polygon points="286,294 328,356 344,436 294,434" fill="#8e816b" />
+
+    <!-- Eye & amber glint -->
+    <polygon points="196,214 234,206 222,228 192,226" fill="#0d1217" />
+    <polygon points="205,215 222,213 216,223 204,221" fill="#e4a948" />
+
+    <!-- Iron & gold bridle strap -->
+    <polygon points="172,272 256,258 262,270 166,284" fill="#342d27" />
+    <polygon points="244,255 266,255 266,274 244,274" fill="#e4a948" />
+
+    <!-- Baltic Auseklis morning star -->
+    <polygon points="256.0,32.0 258.9,49.1 273.0,39.0 262.9,53.1 280.0,56.0 262.9,58.9 273.0,73.0 258.9,62.9 256.0,80.0 253.1,62.9 239.0,73.0 249.1,58.9 232.0,56.0 249.1,53.1 239.0,39.0 253.1,49.1" fill="#f3d488" />
+
+    <!-- Subtle gold rim -->
+    <rect x="6" y="6" width="500" height="500" rx="106" stroke="#e4a948" stroke-opacity="0.37" stroke-width="6" />
+  </g>
+</svg>
