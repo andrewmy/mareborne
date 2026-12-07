@@ -18,10 +18,10 @@
     "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test:coverage && pnpm build"
   },
   "dependencies": {
-    "three": "^0.172.0"
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "@types/three": "^0.172.0",
+    "@types/three": "^0.187.0",
     "@vitest/coverage-v8": "^2.1.8",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
