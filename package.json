@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/three": "^0.172.0",
     "@vitest/coverage-v8": "^2.1.8",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
     "typescript": "^5.7.2",
